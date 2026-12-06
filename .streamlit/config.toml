@@ -1,0 +1,14 @@
+[theme]
+base = "light"
+
+# Pink: warna aksen (progress bar, radio, slider, tombol, tautan)
+primaryColor = "#E91E8C"
+
+# Latar utama: pink sangat muda
+backgroundColor = "#FFF3F8"
+
+# Sidebar, expander, tabel, kotak unggah: hijau muda
+secondaryBackgroundColor = "#DFF3E4"
+
+# Teks: hijau tua
+textColor = "#1B4332"
