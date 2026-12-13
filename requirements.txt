@@ -1,8 +1,12 @@
+
+--index-url https://download.pytorch.org/whl/cpu
+--extra-index-url https://pypi.org/simple
+
 streamlit>=1.40
 tensorflow-cpu==2.21.0
 opencv-python-headless
 numpy
 matplotlib
 Pillow
-torch
-transformers
+torch==2.15.0+cpu
+transformers==5.27.1
